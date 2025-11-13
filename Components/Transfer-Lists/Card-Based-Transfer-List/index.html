@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Card Based Transfer List</title>
+</head>
+
+<body>
+    <header>
+        <h1>Card-Based Transfer List</h1>
+    </header>
+    <div class="container">
+        <div class="list-container">
+            <input type="text" id="searchAvailable" placeholder="Search Available Projects">
+            <div id="availableProjects" class="list"></div>
+            <div>Available Projects: <span id="countAvailable">0</span></div>
+        </div>
+        <div class="buttons-container">
+            <button id="moveToAssigned">→</button>
+            <button id="moveToAvailable">←</button>
+            <button id="reset">Reset</button>
+        </div>
+        <div class="list-container">
+            <input type="text" id="searchAssigned" placeholder="Search Assigned Projects">
+            <div id="assignedProjects" class="list"></div>
+            <div>Assigned Projects: <span id="countAssigned">0</span></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
